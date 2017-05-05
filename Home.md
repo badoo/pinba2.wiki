@@ -1,1 +1,1 @@
-Welcome to the pinba2 wiki!
+see https://github.com/anton-povarov/pinba2/tree/master/wiki
